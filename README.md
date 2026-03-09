@@ -1,6 +1,6 @@
 # Temperature Reverser
 
-This program processes temperature measurements stored in a text file. Each line of the file contains a series of integer temperature values separated by a delimiter.
+A MASM assembly program that reads temperature measurements from a file, converts ASCII-formatted values into signed integers, stores them in memory, and prints the readings in reverse order.
 
 The program performs the following steps:
 
